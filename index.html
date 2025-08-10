@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Web Application with API Integration</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-content">
+                <h1>Modern API Dashboard</h1>
+                <p class="subtitle">Interactive Web Application with Third-party Integration</p>
+            </div>
+        </header>
+
+        <main>
+            <section id="api-section" class="card">
+                <div class="card-header">
+                    <h2>📡 Live API Data</h2>
+                </div>
+                <div class="card-content">
+                    <div id="loading" class="loading">Loading data...</div>
+                    <div id="data-display" class="data-display"></div>
+                </div>
+            </section>
+
+            <section id="storage-section" class="card">
+                <div class="card-header">
+                    <h2>💾 Local Storage Manager</h2>
+                </div>
+                <div class="card-content">
+                    <div class="input-group">
+                        <label for="userInput">Enter your message:</label>
+                        <input type="text" id="userInput" placeholder="Type something here...">
+                        <div class="button-group">
+                            <button id="saveButton" class="btn btn-primary">
+                                <span>💾</span> Save
+                            </button>
+                            <button id="loadButton" class="btn btn-secondary">
+                                <span>📂</span> Load
+                            </button>
+                            <button id="clearButton" class="btn btn-danger">
+                                <span>🗑️</span> Clear
+                            </button>
+                        </div>
+                    </div>
+                    <div id="storedData" class="stored-data"></div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div class="footer-content">
+                <p>Created by <strong>[Your Name]</strong> | <strong>[Your College/Institution]</strong></p>
+                <p>Contact: <strong>[your.email@example.com]</strong> | Student ID: <strong>[Your ID]</strong></p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
